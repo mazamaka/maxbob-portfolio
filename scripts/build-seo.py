@@ -23,7 +23,7 @@ items = [{'@type': 'ListItem', 'position': n, 'name': p['title'], 'url': SITE + 
 data = graph('/projects/', title, description, 'CollectionPage',
              {'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(items), 'itemListElement': items}})
 h = shared_layout(replace_metadata(head, metadata('/projects/', title, description, data=data)), '../')
-h = h.replace('</head>', '<link rel="stylesheet" href="/directory.css?v=1"></head>')
+h = h.replace('</head>', '<link rel="stylesheet" href="/directory.css?v=2"></head>')
 groups = defaultdict(list)
 for p in projects:
     groups[p['category']].append(p)
@@ -56,7 +56,7 @@ for index, (category, entries) in enumerate(groups.items(), 1):
 html = f'''<!doctype html><html lang="en" data-theme="light">{h}<body class="case-page directory-page">
 <a class="skip" href="#directory">Skip to project directory</a>{shared_layout(header, '../')}
 <main class="wrap directory-main" id="top"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>Project directory</span></nav>
-<section class="directory-intro"><p class="workshop-eyebrow">THE PROJECT DIRECTORY</p><h1>Systems, tools<br>and <em>working code.</em></h1>
+<section class="directory-intro"><p class="workshop-eyebrow">The project directory</p><h1>Systems, tools<br>and <em>working code.</em></h1>
 <p>AI agents, browser engineering, automation and infrastructure by Maksym Babenko. Explore public repositories and reviewed overviews of private work.</p>
 <div class="directory-intro-links"><a class="button-primary" href="/#work">Search projects interactively</a><a class="text-link" href="/assets/Maksym-Babenko-CV.pdf?v=20261005">Download CV</a></div></section>
 <nav class="directory-contents" aria-label="Project categories">{''.join(contents)}</nav><div id="directory">{''.join(sections)}</div>

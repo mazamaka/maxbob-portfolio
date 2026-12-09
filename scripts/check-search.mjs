@@ -71,7 +71,7 @@ const gallery=page.split('<!-- PROJECT-GALLERY:START -->')[1].split('<!-- PROJEC
 assert.equal((gallery.match(/class="p-primary"/g)??[]).length,cases.length,'Every featured card needs a case action');
 for(const p of allProjects.filter(p=>p.visibility==='showcase')){
  const card=gallery.split('<article').find(a=>a.includes(`href="${p.href}"`));
- assert.ok(!card?.includes('OPEN SOURCE'),`${p.id}: a showcase card must not claim open source`);
+ assert.ok(!card?.includes('Open source'),`${p.id}: a showcase card must not claim open source`);
 }
 for(const c of cases){
  const href=`cases/${c.slug}/`;

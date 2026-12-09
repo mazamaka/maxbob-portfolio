@@ -2,9 +2,9 @@
 const t=window.portfolioI18n?.t || (value=>value);
 const hero=document.querySelector('.hero');
 const modes={
- ai:{title:'AGENT TO ACTION',name:'octo-mcp',summary:'Give an AI agent browser tools through MCP, Playwright and CDP.',signals:['Agent','MCP tools','Browser'],description:'An illustrative model of the agent-to-browser workflow.',href:'cases/octo-mcp/',link:'Read the octo-mcp case'},
- automation:{title:'COLLECTION TO ALERT',name:'alpha-scout',summary:'Collect research signals, evaluate them with an LLM and deliver focused alerts.',signals:['Sources','LLM analysis','Telegram'],description:'Scheduled collection with a review dashboard and visible source status.',href:'cases/alpha-scout/',link:'Read the alpha-scout case'},
- antifraud:{title:'BROWSER SURFACES',name:'Browser fingerprinting',summary:'Browser customization and diagnostics with nodriver-antidetect and ipqs-checker.',signals:['Configure','Measure','Compare'],description:'Illustrative surfaces. No device fingerprint is collected.',href:'cases/browser-fingerprinting/',link:'Read the fingerprinting case'}
+ ai:{title:'Agent to action',name:'octo-mcp',summary:'Give an AI agent browser tools through MCP, Playwright and CDP.',signals:['Agent','MCP tools','Browser'],description:'An illustrative model of the agent-to-browser workflow.',href:'cases/octo-mcp/',link:'Read the octo-mcp case'},
+ automation:{title:'Collection to alert',name:'alpha-scout',summary:'Collect research signals, evaluate them with an LLM and deliver focused alerts.',signals:['Sources','LLM analysis','Telegram'],description:'Scheduled collection with a review dashboard and visible source status.',href:'cases/alpha-scout/',link:'Read the alpha-scout case'},
+ antifraud:{title:'Browser surfaces',name:'Browser fingerprinting',summary:'Browser customization and diagnostics with nodriver-antidetect and ipqs-checker.',signals:['Configure','Measure','Compare'],description:'Illustrative surfaces. No device fingerprint is collected.',href:'cases/browser-fingerprinting/',link:'Read the fingerprinting case'}
 };
 let selected='ai',heroMode='ai',calm=false;
 function selectMode(mode){

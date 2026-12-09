@@ -44,7 +44,7 @@ export function ActionSearchBar({query,onQueryChange,actions,disabled,resultCoun
    {query?<button className="search-clear" aria-label={t("Clear search")} onClick={()=>{onQueryChange("");input.current?.focus();setOpen(true);}}><X size={17}/></button>:<kbd aria-hidden="true"><Command size={12}/> K</kbd>}
   </div>
   <AnimatePresence>{open&&!disabled&&<motion.div className="action-dropdown" data-placement={placement.side} style={{maxHeight:placement.height}} initial={{opacity:0,y:reduced?0:6}} animate={{opacity:1,y:0}} exit={{opacity:0,y:reduced?0:3}} transition={{duration:reduced?0:.16}}>
-   <div className="suggestion-heading"><span>{t(query.trim()?"QUICK MATCHES":"EXPLORE BY INTEREST")}</span><span>{query.trim()?t("{count} found",{count:resultCount}):"EN / RU / UK"}</span></div>
+   <div className="suggestion-heading"><span>{t(query.trim()?"Quick matches":"Explore by interest")}</span><span>{query.trim()?t("{count} found",{count:resultCount}):"EN / RU / UK"}</span></div>
    <ul id="project-suggestions" role="listbox" aria-label={t("Project suggestions")}>
     {actions.map((action,i)=><li id={`suggestion-${action.id}`} role="option" aria-selected={i===active} key={action.id} className={i===active?"suggestion active":"suggestion"} onPointerDown={e=>e.preventDefault()} onMouseEnter={()=>setActive(i)} onClick={()=>choose(action)}>
       <span className="suggestion-icon" aria-hidden="true">{action.icon}</span><span className="suggestion-copy"><strong>{action.label}</strong>{action.description&&<small>{action.description}</small>}</span><span className="suggestion-end">{action.end}</span>

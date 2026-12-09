@@ -75,7 +75,7 @@ export const InteractiveTravelCard = React.forwardRef<HTMLDivElement, Interactiv
           <span className="p-art-caption">{t(subtitle)}</span>
         </div>
         <div className="p-card-top pb:flex pb:items-center pb:justify-between">
-          <span className="p-card-label">{label ? t(label) : rank && rank <= 3 ? t("FEATURED CASE") : repository ? t("OPEN SOURCE") : t("LIVE PRODUCT")}</span>
+          <span className="p-card-label">{label ? t(label) : rank && rank <= 3 ? t("Featured case") : repository ? t("Open source") : t("Live product")}</span>
           <a className="p-top-link" href={href} {...linkProps} aria-label={`${repository ? t("GitHub repository") : t("Visit website")}: ${title}${stars !== undefined ? t(", {count} stars",{count:stars}) : ""}`} title={stars !== undefined ? t("{count} total GitHub stars",{count:stars}) : t("Visit {name}",{name:title})}>
             {stars !== undefined ? <><Star size={14} aria-hidden="true"/><span>{stars}</span></> : <Globe size={16} aria-hidden="true"/>}
           </a>
