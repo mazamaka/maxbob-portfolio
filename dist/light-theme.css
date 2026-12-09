@@ -169,7 +169,7 @@
 .expertise-expanded .bench-tools{gap:7px;margin:21px 0 25px}
 .expertise-expanded .bench-tools a{font-size:12px;padding:7px 9px;color:#495b3a;max-width:100%;line-height:1.4}
 .bench-evidence{margin:auto -25px 0;padding:16px 25px 18px;border-top:1px solid #d9dfcb;background:#fffdf35c}
-.bench-evidence-label{display:block;margin-bottom:9px;color:#667356;font-size:12px;letter-spacing:.01em;text-transform:uppercase}
+.bench-evidence-label{display:block;margin-bottom:9px;color:#667356;font-size:12px;letter-spacing:.01em}
 .bench-evidence>div{display:flex;flex-wrap:wrap;gap:8px 17px}
 .bench-evidence a{display:inline-flex;align-items:center;gap:7px;color:#405e42;font-size:12px;line-height:1.5;border-bottom:1px solid transparent}
 .bench-evidence a:hover{border-bottom-color:currentColor}
