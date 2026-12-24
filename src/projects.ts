@@ -19,7 +19,7 @@ const items = [
   {repo:"maxbob-minecraft-companion", title:"MaxBob Legacy", category:"Game AI / Minecraft", icon:Pickaxe, visual:"game", id:"project-maxbob", description:"A Minecraft server where every player gets a personal AI companion bot: a Forge mod body and an LLM planner brain.", tags:["Minecraft Forge","Java","Python","LLM"], live:"https://mc.maxbob.xyz", liveLabel:"Website", label:"AI companion"},
   // A game, not open source: the public repository holds its website and releases. The wide card fills the rest of the last row.
   // imageVersion names its frames (-v2: the game's 0.9.36 look); a new name gets past the CDN's four-hour cache.
-  {repo:"ember-foundry-game", title:"Ember Foundry", category:"Game development / Godot", icon:Castle, visual:"game", id:"project-ember", imageVersion:2, description:"A factory-building tower defense in Godot 4, with code-built 3D art, procedural maps and Windows/macOS installers.", tags:["Godot 4","GDScript","Blender Python"], live:"https://mazamaka.github.io/ember-foundry-game/", liveLabel:"Game website", label:"Free game", wide:true}
+  {repo:"ember-foundry-game", title:"Ember Foundry", category:"Game development / Godot", icon:Castle, visual:"game", id:"project-ember", imageVersion:2, description:"A factory-building tower defense in Godot 4, with code-built 3D art and procedural maps.", tags:["Godot 4","GDScript","Blender Python"], live:"https://mazamaka.github.io/ember-foundry-game/", liveLabel:"Game website", label:"Coming to Steam", wide:true}
 ];
 export const projects = items.map((project, index) => {
   const repo = snapshot.repositories.find(item => item.name === project.repo);

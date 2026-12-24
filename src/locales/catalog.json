@@ -739,9 +739,9 @@
     "Мониторинг токенов Solana со сбором в реальном времени, торговыми процессами и админкой. Исходный код закрыт. Обзор описывает инженерный объём работы без раскрытия реализации и данных клиентов.",
     "Моніторинг токенів Solana зі збором у реальному часі, торговими процесами та адмінкою. Вихідний код закритий. Огляд описує інженерний обсяг роботи без розкриття реалізації та даних клієнтів."
   ],
-  "Factory-building tower defense in Godot 4 with code-built 3D art, procedural maps and free Windows/macOS builds.": [
-    "Фабрика и tower defense на Godot 4: 3D-модели из кода, процедурные карты, бесплатные сборки для Windows и macOS.",
-    "Фабрика й tower defense на Godot 4: 3D-моделі з коду, процедурні мапи, безкоштовні збірки для Windows і macOS."
+  "Factory-building tower defense in Godot 4 with code-built 3D art and procedural maps, coming soon to Steam.": [
+    "Фабрика и tower defense на Godot 4: 3D-модели из кода и процедурные карты, скоро в Steam.",
+    "Фабрика й tower defense на Godot 4: 3D-моделі з коду та процедурні мапи, скоро в Steam."
   ],
   "Build production chains by day — lumberjacks, conveyor belts, smelters and forges — and defend the castle at night with 11 tower types and 22 upgrade branches.": [
     "Днём — производственные цепочки: лесорубы, конвейерные ленты, плавильни и кузницы; ночью — оборона замка: 11 типов башен и 22 ветки улучшений.",
@@ -751,9 +751,9 @@
     "Здания генерируются скриптами Blender на Python; 138 автотестов, замеры плавности кадров и сборка установщиков одной командой делают выпуски воспроизводимыми.",
     "Будівлі генеруються скриптами Blender на Python; 138 автотестів, вимірювання плавності кадрів і збирання інсталяторів однією командою роблять випуски відтворюваними."
   ],
-  "A bilingual website with real gameplay footage offers free downloads for Windows and macOS with SHA-256 checksums.": [
-    "Двуязычный сайт с реальными кадрами игры: бесплатные загрузки для Windows и macOS с контрольными суммами SHA-256.",
-    "Двомовний сайт із реальними кадрами гри: безкоштовні завантаження для Windows і macOS з контрольними сумами SHA-256."
+  "A bilingual website shows real gameplay footage; the game is getting ready for Early Access on Steam.": [
+    "Двуязычный сайт с реальными кадрами игры; сама игра готовится к выходу в раннем доступе Steam.",
+    "Двомовний сайт із реальними кадрами гри; сама гра готується до виходу в ранньому доступі Steam."
   ],
   "A Minecraft Java server with a personal AI companion bot for every player: a Forge mod body, an LLM planner brain and a launcher with signed updates.": [
     "Сервер Minecraft Java с личным ИИ-напарником для каждого игрока: тело — Forge-мод, мозг — LLM-планировщик, плюс лаунчер с подписанными обновлениями.",
