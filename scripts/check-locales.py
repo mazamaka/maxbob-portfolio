@@ -35,7 +35,7 @@ for file in DIST.rglob('*.html'):
         assert doc.alternates[lang]==SITE+expected
     assert doc.alternates['x-default']==SITE+base
     for asset in doc.assets:assert (DIST/asset.lstrip('/')).is_file(),asset
-    assert '/settings.js?v=28' in file.read_text() and '/dark-theme.css?v=25' in file.read_text()
+    assert '/settings.js?v=29' in file.read_text() and '/dark-theme.css?v=25' in file.read_text()
     if base=='/projects/':
         for value in ('Public showcase · source private','Open the showcase','View public repository'):
             assert (value if locale=='en' else dictionary[value][0 if locale=='ru' else 1]) in file.read_text(),(file,value)
